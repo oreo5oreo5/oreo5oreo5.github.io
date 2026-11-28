@@ -1,1 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENTRY — 001 | バフェット引退後の商社株 — Slow thinking club</title>
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --ink: #1f1d18;
+    --ink-soft: #4a463d;
+    --ink-mute: #8a8478;
+    --line: #d9d3c4;
+    --accent: #6b5d3f;
+    --quote: #efe9dc;
+    --card: #fbf9f3;
+  }
 
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", "Songti SC", serif;
+    line-height: 2.05;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 40px 140px;
+  }
+
+  .nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 56px;
+  }
+
+  .nav-link {
+    display: inline-block;
+    padding: 8px 16px;
+    font-family: "Helvetica Neue", "Hiragino Kaku Gothic ProN", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    color: var(--accent);
+    text-decoration: none;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .nav-link:hover {
+    background: var(--quote);
+    border-color: var(--accent);
+  }
+
+  .article-card {
+    padding: 48px 40px;
+    background: var(--card);
+    border: 1px solid var(--line);
+  }
+
+  .group-badge {
+    display: block;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .entry-label {
+    display: inline-block;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--ink-mute);
+    margin-bottom: 24px;
+  }
+
+  .meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+    font-size: 13px;
+    color: var(--ink-mute);
+  }
+
+  .date {
+    font-family: "Helvetica Neue", sans-serif;
+    letter-spacing: 0.1em;
+  }
+
+  .source {
+    line-height: 1.7;
+  }
+
+  h1 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.7;
+    margin-bottom: 36px;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .source-quote {
+    margin: 32px 0;
+    padding: 20px 24px;
+    background: rgba(107, 93, 63, 0.06);
+    border-left: 2px solid var(--accent);
+    font-size: 15.5px;
+    line-height: 1.95;
+    color: var(--ink);
+  }
+
+  .body p {
+    margin-bottom: 24px;
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 2;
+  }
+
+  .body p:last-child {
+    margin-bottom: 0;
+  }
+
+  .tags {
+    margin-top: 36px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .tags span {
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.05em;
+  }
+
+  .group-note {
+    margin-top: 48px;
+    padding: 32px 28px;
+    background: #ffffff;
+    border: 1px dashed var(--line);
+  }
+
+  .group-note p {
+    font-size: 14.5px;
+    line-height: 1.95;
+    margin-bottom: 16px;
+    color: var(--ink-mute);
+  }
+
+  .group-note p:last-child {
+    margin-bottom: 0;
+  }
+
+  .group-note strong {
+    color: var(--ink-soft);
+    font-weight: 500;
+  }
+
+  .group-link {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 13px !important;
+    color: var(--accent);
+  }
+
+  .group-link a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    word-break: break-all;
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 48px 20px 100px; }
+    .article-card { padding: 32px 24px; }
+    h1 { font-size: 20px; }
+    .group-note { padding: 24px 20px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="ページナビゲーション">
+      <a class="nav-link" href="../groups/club.html">← SLOW THINKING CLUB へ戻る</a>
+      <a class="nav-link" href="../index.html">TOP へ戻る</a>
+    </nav>
+
+    <article class="article-card">
+      <span class="group-badge">GROUP ② — SLOW THINKING CLUB</span>
+      <span class="entry-label">ENTRY — 001</span>
+
+      <div class="meta">
+        <span class="date">2026.01.07</span>
+        <span class="source">日本経済新聞 2026年1月7日付け 16面【バフェット・マネー蜜月続く ─ 伊藤忠、利益と還元両にらみ】</span>
+      </div>
+
+      <h1>バフェット引退後の商社株 ─ 後継者グレッグ・アベル時代の変化を読み解く</h1>
+
+      <div class="body">
+        <div class="source-quote">
+          「伊藤忠商事の株取得を主導した米バークシャ・ハザウェイのトップ、ウォーレン・バフェット氏が引退した。急成長した伊藤忠株への高値警戒感も加わり、バフェット・マネー流出を心配する声がある。動向を読むカギは、バフェット後継者が2月に書く『株主への手紙』だ。明かされた内容をみると両社の蜜月は続く可能性が高い。」
+        </div>
+
+        <p>投資の神様と言われたウォーレン・バフェットさんが去年の年末に引退されました。何かと今まで投資関係について、引き合いに出されるほどの影響力のある方の引退については皆さまもいろいろと思いがありますが、どのように見ておられますか？</p>
+
+        <p>この伊藤忠商事を含む五大商社への出資についてもいろいろと叫ばれました。コングロマリットディスカウントに陥る商社の株をなぜバフェットさんは買ったのか。また追加出資し続けるのか。</p>
+
+        <p>今日の記事では蜜月続くと書かれています。バフェットさんは一度買ったら、ずっと持ち続けるでしょう。</p>
+
+        <p>しかし、後継者のグレッグ・アベルさんはどうでしょうか？バフェットさんのお眼鏡にかなった人です。</p>
+
+        <p>この方が今後、影響力を及ぼすようになるわけですが、アップルのスティーブ・ジョブズからティム・クックさんに変わるぐらいの変動なのか、そうでもないのか。</p>
+
+        <p>皆さまのご意見はどうでしょうか？</p>
+      </div>
+
+      <div class="tags">
+        <span>#ウォーレンバフェット</span>
+        <span>#バークシャハザウェイ</span>
+        <span>#伊藤忠商事</span>
+      </div>
+
+      <div class="group-note">
+        <p><strong>⚫ このグループでは、</strong></p>
+        <p>経済・金融・国際情勢を“急がず、深く”読み解くことを大切にしています。</p>
+        <p>構造を読み、問いを育てる slow thinking に共感される方は、ぜひご参加ください。<br>世界をゆっくり読む仲間を、静かに募集中です。</p>
+        <p><strong>Slow thinking club</strong> ─ 世界をゆっくり読む会。</p>
+        <p class="group-link">@WB登記測量事務所<br>
+        <a href="https://lnkd.in/g8nGQUT6" target="_blank" rel="noopener noreferrer">https://lnkd.in/g8nGQUT6</a></p>
+      </div>
+    </article>
+  </div>
+</body>
+</html>
