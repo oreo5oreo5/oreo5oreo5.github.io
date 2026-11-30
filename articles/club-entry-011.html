@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENTRY 011 — 株主還元は誰のためなのか ── アクティビストと成長投資のジレンマ — Slow Thinking Academy</title>
+<style>
+:root{--bg:#f7f5f0;--ink:#1f1d18;--ink-soft:#4a463d;--ink-mute:#8a8478;--line:#d9d3c4;--accent:#6b5d3f;--accent-soft:#a89473;--quote:#efe9dc;--card:#fbf9f3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Songti SC",serif;line-height:2.05;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:80px 40px 160px}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;padding:32px 40px;border-bottom:1px solid var(--line);background:rgba(247,245,240,0.85)}
+.site-header .site-title{font-size:16px;letter-spacing:0.06em;color:var(--ink);text-decoration:none}
+.site-header .site-nav{font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;letter-spacing:0.2em;color:var(--accent);text-decoration:none}
+.site-header .site-nav:hover{color:var(--ink)}
+.crumbs{font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;letter-spacing:0.15em;color:var(--ink-mute);margin-bottom:40px;padding-bottom:20px;border-bottom:1px solid var(--line);display:flex;align-items:center;flex-wrap:wrap;gap:8px;text-transform:uppercase}
+.crumbs a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+.crumbs .sep{color:var(--line)}
+.crumbs .current{color:var(--ink)}
+.hero{padding-top:40px;padding-bottom:56px}
+.post-label{display:inline-block;font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;letter-spacing:0.3em;color:var(--accent);margin-bottom:12px;text-transform:uppercase}
+.post-meta{display:flex;flex-wrap:wrap;gap:18px;align-items:baseline;margin-bottom:20px;font-size:12px;color:var(--ink-mute);font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;letter-spacing:0.05em;padding-top:14px;border-top:1px solid var(--line)}
+.post-meta>span{display:inline-flex;align-items:center}
+.post-meta>span::before{content:"─";margin-right:8px;color:var(--accent-soft);font-size:10px}
+.post-meta>span:first-child::before{display:none}
+h1.post-title{font-size:38px;font-weight:500;letter-spacing:0.04em;line-height:1.5;margin:24px 0 28px;color:var(--ink)}
+.post-body p{margin-bottom:28px;color:var(--ink-soft);font-size:17px;line-height:2.05}
+.post-body h2{font-size:24px;font-weight:500;line-height:1.7;margin:56px 0 28px;color:var(--ink)}
+.post-source-quote{margin:40px 0;padding:28px 32px;background:var(--quote);border-left:2px solid var(--accent);font-size:16px;line-height:2;color:var(--ink)}
+.post-tags{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.post-tags-label{font-family:"Helvetica Neue",sans-serif;font-size:11px;letter-spacing:0.3em;color:var(--ink-mute);margin-right:8px}
+.post-tags span{font-size:13px;color:var(--accent)}
+.post-tags span::before{content:"#";color:var(--accent-soft);margin-right:1px}
+.post-group-note{margin-top:64px;padding:32px 36px;background:rgba(107,93,63,0.04);border-left:2px solid var(--accent);font-size:14.5px;line-height:2;color:var(--ink-mute)}
+.post-group-note p{margin-bottom:14px;font-size:14.5px;color:var(--ink-mute)}
+.post-group-link{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--accent)}
+.post-group-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);word-break:break-all}
+.article-nav{margin-top:96px;padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.article-nav a{font-family:"Helvetica Neue",sans-serif;font-size:12px;letter-spacing:0.2em;color:var(--accent);text-decoration:none;padding:12px 20px;border:1px solid var(--line);background:#fff}
+.article-nav .center{margin:0 auto}
+@media(max-width:640px){body{font-size:16px}.wrap{padding:60px 24px 120px}.site-header{padding:24px;flex-direction:column;align-items:flex-start;gap:12px}h1.post-title{font-size:25px}.post-meta{flex-direction:column;gap:8px;align-items:flex-start}.post-source-quote{padding:22px 24px;font-size:15px}.article-nav{flex-direction:column;align-items:stretch}.article-nav .center{margin:0}.article-nav a{text-align:center}}
+</style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MFN6CDXL');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFN6CDXL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="site-header">
+  <a class="site-title" href="../index.html">Slow Thinking Academy</a>
+  <a class="site-nav" href="../groups/club.html">← GROUP ②</a>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="crumbs">
+      <a href="../index.html">Top</a><span class="sep">›</span>
+      <a href="../groups/club.html">GROUP ② club</a><span class="sep">›</span>
+      <span class="current">ENTRY 011</span>
+    </div>
+    <span class="post-label">ENTRY — 011 / GROUP ②</span>
+    <h1 class="post-title">株主還元は誰のためなのか ── アクティビストと成長投資のジレンマ</h1>
+    <div class="post-meta">
+      <span>2026.12.01</span>
+      <span>日本経済新聞「株主還元、成長で増やす」より</span>
+    </div>
+  </section>
+  <section>
+    <article class="post-body">
+
+      <div class="post-source-quote">「企業の株主還元に政官界の厳しい視線が注がれている。人件費や設備投資を抑制しながら株主還元ばかり増やしているとの批判だ。確かに還元は2000年度と比較して9倍に増えたが、市場を重視する経営にシフトするなかで底上げされた側面が強い。その流れは一巡しつつあり、今後は成長を伴う還元拡大につなげていく必要がある。」</div>
+      <p>今回の記事を読んで、最初に引っかかったのは「政官界の厳しい視線」という表現でした。続いて、産業構造審議会が企業経営に「疑問を投げかけた」と紹介されています。しかし、冒頭では「批判」と書かれています。この二つは、同じ意味なのでしょうか。</p>
+      <p>私は、ここを分けて読む必要があると感じました。産業構造審議会の発言は、株主還元を求める声に企業が萎縮し、新事業への投資が滞っているのではないか、という問題提起です。一方、記事冒頭の「批判」は、株主還元の拡大そのものに対する、より広い問題意識を指しているように読めます。</p>
+      <h2>「政官界の批判」は、どこから来ているのか</h2>
+      <div class="post-source-quote">「株主還元を求める声の大きさに萎縮し、新事業への投資を滞らせてしまっているようにも見える。」<br>── 2025年5月、産業構造審議会</div>
+      <p>記事では、株主還元への批判が高まったのは2020年ごろからだと説明されています。岸田文雄政権の「新しい資本主義」は、株主第一主義からの転換を掲げました。その議論を支えた研究者が、企業の資金の使い道を比較するデータを示し、売上高や従業員報酬の伸びに比べて株主還元が大きく増えたことを問題として提示した、という流れです。</p>
+      <p>ただし、ここで考えたいのは、岸田政権が株主還元を批判したという単純な話ではありません。むしろ、株主還元が長く十分ではなかった日本企業が、市場を重視する経営へ転換してきた歴史も同時に見る必要があります。</p>
+      <p>かつての日本企業は、銀行からの借り入れを主な資金調達手段とし、株式の持ち合いによって経営者が株主からの圧力を受けにくい構造にありました。配当水準も欧米企業と比べて低く、株主を重視する経営への転換には時間がかかりました。そうした経緯を踏まえれば、株主還元が増えたこと自体を、ただちに問題と決めつけることはできないはずです。</p>
+      <p>つまり、株主還元の拡大には、過去の遅れを是正してきた側面があります。そこを十分に説明せず、増加したという数字だけを取り上げて批判するなら、議論の前提が抜け落ちてしまいます。</p>
+      <h2>問題は「還元の増加」なのか、「成長投資の不足」なのか</h2>
+      <p>私には、株主還元が増えたことそのものよりも、その資金がどのような経営判断の結果として株主に戻されているのかが重要に思えます。</p>
+      <p>不採算事業を整理し、使われていない資産を売却し、資本効率を改善する。その結果として生まれた余剰資金を株主に還元することには合理性があります。成長の見込めない事業に資金を抱え続けるより、資金を株主に返し、別の企業や事業で活用してもらう方が、経済全体にとって望ましい場合もあるでしょう。</p>
+      <p>一方で、本来なら新事業や研究開発、人材、設備に投資できる企業までが、短期的な資本効率や株主還元の要求を優先しているとすれば、話は変わります。目先の利益率を高めることと、企業が将来にわたって稼ぐ力を育てることは、必ずしも一致しません。</p>
+      <p>従業員報酬や設備投資が十分に伸びていないという比較は、重要な問題提起です。ただ、その数字だけで「株主還元が増えたから賃金や投資が抑えられた」と因果関係まで断定することはできません。企業の収益力、産業構造、需要見通し、経営者の判断など、複数の要因を分けて見る必要があります。</p>
+      <h2>私が注目するのは、アクティビストの存在</h2>
+      <div class="post-source-quote">「アクティビスト（物言う株主）は余剰資金は株主に返せと圧力をかけ、蓄積を吐き出す『引き算』の経営改革のイメージが強くなった。」</div>
+      <p>今回、私が最も気になったのはアクティビストです。企業が保有する現金や不動産、政策保有株式などに目を向け、余剰資金を株主に返すよう求める。こうした働きかけが強まれば、経営者は長期的な投資よりも、短期的に説明しやすい資本効率の改善や還元を優先せざるを得なくなることがあるのではないでしょうか。</p>
+      <p>もちろん、アクティビストの活動を一律に否定することはできません。経営者が資金を非効率な事業や資産に滞留させている場合、外部から問いを突きつけることは、企業統治を改善するきっかけになります。経営者が株主や市場に説明責任を果たすことも、上場企業に求められる重要な要素です。</p>
+      <p>しかし、問題は、その要求が企業の長期的な成長戦略と整合しているかどうかです。資金を返すことが常に正しいわけではありません。将来の成長に必要な投資まで「余剰」と見なされ、経営者が挑戦を避けるようになれば、企業の競争力を損なう可能性があります。</p>
+      <p>私は、企業が本来やりたい投資を、アクティビストの圧力によって断念しているケースがあるのではないかと考えています。ただし、それがどの程度広がっているのかは、個別企業の投資計画や株主提案、経営判断を検証しなければ分かりません。アクティビストの存在だけを原因と決めつけるのではなく、どのような要求が、どのような経営判断につながったのかを見ていく必要があります。</p>
+      <h2>企業は誰に向かって経営しているのか</h2>
+      <p>ここには、上場企業の経営をめぐる根本的な問いがあります。企業は株主のものなのか。それとも、従業員、取引先、顧客、地域社会など、さまざまな利害関係者とともに成り立つ存在なのか。</p>
+      <p>株主は企業に資本を提供し、リスクを負っています。その利益を軽視してよいわけではありません。しかし、株主の利益を短期的な株価や配当だけで測れば、研究開発や人材育成のように成果が出るまで時間のかかる投資は、どうしても後回しになりやすくなります。</p>
+      <p>反対に、長期的な成長を理由にすれば、経営者が非効率な事業を温存し続ける危険もあります。だからこそ必要なのは、株主還元か成長投資かという二者択一ではなく、投資の目的と成果、資金を残す理由、還元する理由を、経営者が具体的に説明することだと思います。</p>
+      <h2>「引き算」の改革から「成長をつくる」改革へ</h2>
+      <p>日本企業は、銀行中心の経営から市場を重視する経営へと転換し、株主還元の水準を引き上げてきました。その過程には、過去の課題を是正する意味があったはずです。だから、株主還元が増えたという事実だけをもって、これまでの改革を否定するのは適切ではありません。</p>
+      <p>一方で、資産を売り、余剰資金を返し、資本効率を高める「引き算」だけでは、企業の未来はつくれません。新しい市場を開拓し、技術を育て、人材に投資し、事業を成長させる「足し算」の経営が必要です。</p>
+      <p>産業構造審議会が投げかけた「疑問」は、株主還元をやめるべきだという話ではなく、株主還元への圧力によって成長投資が萎縮していないか、という問いとして受け止めるべきでしょう。そして、記事冒頭の「批判」がどの主体の、どのような主張を指しているのかは、文章の構成だけで決めつけず、発言者や政策文書を確認して整理したいところです。</p>
+      <p>私が本当に解消すべきだと感じるのは、株主還元そのものではありません。企業が長期的な成長に必要な投資を、自信を持って選択できる環境があるのかという点です。アクティビストの要求も、経営者の説明責任も、成長につながる資本配分を促す方向に機能しているのか。そこにこそ議論の焦点を置くべきではないでしょうか。</p>
+      <p>株主還元を増やすことと、企業が成長することは、本来対立するものではないはずです。成長によって利益やキャッシュフローが拡大し、その成果を株主にも従業員にも還元できる。そんな循環をつくれるかどうかが、これからの日本企業に問われていると思います。</p>
+      <p>皆さまは、株主還元への圧力は日本企業の経営を健全にしていると思いますか。それとも、長期的な成長投資を妨げているのでしょうか。</p>
+    </article>
+    <div class="post-tags">
+      <span class="post-tags-label">Tags</span>
+      <span>株主還元</span><span>アクティビスト</span><span>成長投資</span><span>企業統治</span><span>資本効率</span><span>日本企業</span><span>新しい資本主義</span>
+    </div>
+    <div class="post-group-note">
+      <p><strong>このグループでは、</strong></p>
+      <p>経済・金融・国際情勢を「急がず、深く」読み解くことを大切にしています。</p>
+      <p>ニュースを単なる出来事として消費するのではなく、その背景にある構造や力学、これから起こり得る変化を考える。</p>
+      <p>一つのニュースから問いを育て、異なる視点を持ち寄りながら、世界をゆっくり読んでいきます。</p>
+      <p><strong>Slow thinking club ─ 世界をゆっくり読む会。</strong></p>
+      <p>答えを急がず、問いを持ったまま考えてみたい方。ぜひ、この対話に加わってください。</p>
+      <p class="post-group-link">@WB登記測量事務所<br><a href="https://lnkd.in/g8nGQUT6" target="_blank" rel="noopener">https://lnkd.in/g8nGQUT6</a></p>
+    </div>
+    <section class="site-access" aria-label="アクセス状況" style="margin:36px auto 28px;padding:20px 18px;max-width:760px;border-top:1px solid var(--line,#d9d3c4);border-bottom:1px solid var(--line,#d9d3c4);text-align:center;background:rgba(107,93,63,0.025);">
+      <div style="font-size:11px;letter-spacing:.18em;color:var(--ink-mute,#8a8478);margin-bottom:16px;">アクセス状況</div>
+      <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;">
+        <div><div style="font-size:12px;color:var(--ink-mute,#8a8478);margin-bottom:6px;">サイト全体の閲覧数</div><div class="counterapi" ns="oreo5oreo5.github.io" key="total-visits" style="min-height:32px;display:flex;justify-content:center;align-items:center;color:var(--accent,#6b5d3f);font-family:Arial,sans-serif;"></div></div>
+        <div><div style="font-size:12px;color:var(--ink-mute,#8a8478);margin-bottom:6px;">このページの閲覧数</div><div class="counterapi" ns="oreo5oreo5.github.io" key="article-club-011" style="min-height:32px;display:flex;justify-content:center;align-items:center;color:var(--accent,#6b5d3f);font-family:Arial,sans-serif;"></div></div>
+      </div>
+    </section>
+    <nav class="article-nav">
+      <a class="center" href="../groups/club.html">GROUP ② に戻る</a>
+      <a href="../index.html">↑ 目次に戻る</a>
+    </nav>
+  </section>
+</div>
+<script src="https://counterapi.com/c.js?ns=oreo5oreo5.github.io" async></script>
+</body>
+</html>
