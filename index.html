@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Slow Thinking Academy — 構想</title>
+<title>Slow Thinking Academy｜世界の見方を、ひとつ増やす。</title>
+<meta name="description" content="知的好奇心を羅針盤に、世界を広く深く見つめる。問いを持ち寄り、考察を読み、対話から新しい視点を育てるSlow Thinking Academy。">
+<meta property="og:title" content="Slow Thinking Academy｜世界の見方を、ひとつ増やす。">
+<meta property="og:description" content="一人の問いから、みんなの思考へ。知的好奇心を軸に、問い・考察・対話を蓄積する場所。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oreo5oreo5.github.io/slow-thinking-academy/">
 <style>
 :root{--bg:#f7f5f0;--ink:#1f1d18;--ink-soft:#4a463d;--ink-mute:#8a8478;--line:#d9d3c4;--accent:#6b5d3f;--accent-soft:#a89473;--quote:#efe9dc;--card:#fbf9f3}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -62,6 +67,15 @@ p strong{color:var(--ink);font-weight:500}
 .group-card-meta{font-family:"Helvetica Neue",sans-serif;font-size:11px;letter-spacing:0.2em;color:var(--ink-mute);border-top:1px solid var(--line);padding-top:14px}
 .group-card-link{font-family:"Helvetica Neue",sans-serif;font-size:11px;letter-spacing:0.25em;color:var(--accent);border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
 .group-note{font-size:13px;color:var(--ink-mute);line-height:1.9;padding:14px 18px;background:rgba(107,93,63,0.04);border-left:2px solid var(--line)}
+.latest-list{display:grid;gap:14px;margin:36px 0}
+.latest-card{display:block;padding:24px 26px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;transition:background .2s,border-color .2s}
+.latest-card:hover{background:var(--quote);border-color:var(--accent)}
+.latest-label{font-family:"Helvetica Neue",sans-serif;font-size:11px;letter-spacing:.18em;color:var(--accent);margin-bottom:8px}
+.latest-title{font-size:18px;line-height:1.7;color:var(--ink);margin-bottom:8px}
+.latest-meta{font-size:12px;color:var(--ink-mute)}
+.text-link{display:inline-block;color:var(--accent);font-size:13px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.site-nav-group{display:flex;gap:22px;align-items:center}
+@media(max-width:640px){.site-nav-group{flex-wrap:wrap;gap:12px 18px}}
 .join-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0 32px}
 .join-card{background:var(--card);border:1px solid var(--line);padding:32px 24px;text-align:left;transition:border-color 0.25s,transform 0.25s;position:relative;overflow:hidden}
 .join-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:transparent;transition:background 0.25s ease}
@@ -105,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header class="site-header">
   <a class="site-title" href="index.html">Slow Thinking Academy</a>
-  <a class="site-nav" href="community.html">COMMUNITY SPACE →</a>
+  <nav class="site-nav-group"><a class="site-nav" href="#latest">LATEST THINKING</a><a class="site-nav" href="#group-index">GROUPS</a><a class="site-nav" href="community.html">COMMUNITY →</a></nav>
 </header>
 
 <div class="wrap">
@@ -296,6 +310,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>その最初の輪が、いまゆっくりと回り始めています。</p>
   </section>
 
+  <section id="latest">
+    <div class="chapter-num">05 — LATEST THINKING</div>
+    <h2>最近の考察から、世界を読み直す</h2>
+    <p>ニュースを知るだけでなく、その背景にある構造や、私たちの暮らしとのつながりを考える。ここから最新の思考の軌跡を読めます。</p>
+    <div class="latest-list">
+      <a class="latest-card" href="articles/club-entry-020.html">
+        <div class="latest-label">SLOW THINKING CLUB / ENTRY 020</div>
+        <div class="latest-title">海峡封鎖は、いつ日本の存立危機になるのか ── ホルムズ海峡と集団的自衛権の境界</div>
+        <div class="latest-meta">2026.12.02　｜　国際情勢・安全保障</div>
+      </a>
+      <a class="latest-card" href="articles/club-entry-019.html">
+        <div class="latest-label">SLOW THINKING CLUB / ENTRY 019</div>
+        <div class="latest-title">支配しようとする国が、なぜ振り回されるのか ── 米中競争とAIが問い直す人間の主体性</div>
+        <div class="latest-meta">2026.12.02　｜　米中関係・AI</div>
+      </a>
+      <a class="latest-card" href="articles/club-entry-018.html">
+        <div class="latest-label">SLOW THINKING CLUB / ENTRY 018</div>
+        <div class="latest-title">原油指標を混同していないか ── ブレント、WTI、そして日本が見るべき価格</div>
+        <div class="latest-meta">2026.12.02　｜　エネルギー・市場</div>
+      </a>
+    </div>
+    <a class="text-link" href="groups/club.html">Slow Thinking Club の記事一覧を見る →</a>
+  </section>
+
   <section id="group-index">
     <div class="chapter-num">05 — 思考の軌跡</div>
     <h2>LinkedIn に書き残してきた言葉たち</h2>
@@ -416,7 +454,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section id="join">
-    <div class="chapter-num">08 — JOIN</div>
+    <div class="chapter-num">09 — JOIN</div>
     <h2>あなたも、一つの問いから始めてみませんか</h2>
 
     <p>ここまでの話を聞いて、何か一つでも<strong>「なるほど」</strong>と思った点があるなら─<br>
@@ -449,6 +487,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     まずは、<strong>一つの違和感</strong>を、言葉にして残してみてください。</p>
 
     <p>それが、Slow Thinking Academy への参加の第一歩です。</p>
+    <p><a class="text-link" href="community.html">今週の問いを読み、参加方法を確認する →</a></p>
 
     <div class="quote-block with-margin">
       知的好奇心を羅針盤に、<br>
