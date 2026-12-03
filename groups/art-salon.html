@@ -59,6 +59,14 @@ footer{margin-top:120px;padding-top:56px;border-top:1px solid var(--line);text-a
   section{padding-top:56px}
   .preparing-card{padding:40px 24px}
 }
+
+/* 思考の重要ポイント：深みのある赤を控えめに使用 */
+:root{--thinking-red:#a33b32;--thinking-red-soft:#f4e7e3}
+strong,b,.key-point,.important-word{color:var(--thinking-red);font-weight:600}
+mark{background:linear-gradient(transparent 58%,rgba(163,59,50,.18) 58%);color:var(--thinking-red);padding:0 .12em}
+.quote-block,.question{border-left-color:var(--thinking-red)}
+.latest-label{color:var(--thinking-red)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--thinking-red);outline-offset:3px}
 </style>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
