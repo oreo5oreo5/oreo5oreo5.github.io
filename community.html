@@ -29,6 +29,14 @@ ul{padding-left:1.3em;color:var(--soft)}li{margin:8px 0}
 .cta{display:inline-block;padding:12px 20px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;margin:8px 8px 0 0;font-size:14px}
 footer{border-top:1px solid var(--line);padding-top:28px;color:var(--mute);font-size:12px;text-align:center;margin-top:80px}
 @media(max-width:600px){main{padding:48px 22px 80px}.steps{grid-template-columns:1fr}.intro{font-size:17px}.question{padding:22px}}
+
+/* 思考の重要ポイント：深みのある赤を控えめに使用 */
+:root{--thinking-red:#a33b32;--thinking-red-soft:#f4e7e3}
+strong,b,.key-point,.important-word{color:var(--thinking-red);font-weight:600}
+mark{background:linear-gradient(transparent 58%,rgba(163,59,50,.18) 58%);color:var(--thinking-red);padding:0 .12em}
+.quote-block,.question{border-left-color:var(--thinking-red)}
+.latest-label{color:var(--thinking-red)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--thinking-red);outline-offset:3px}
 </style>
 </head>
 <body>
