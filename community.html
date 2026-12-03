@@ -19,6 +19,12 @@ section{margin:64px 0}.question{background:var(--quote);padding:30px;border-left
 .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.step,.principle{background:var(--card);border:1px solid var(--line);padding:22px}
 .step small{font:11px "Helvetica Neue",sans-serif;letter-spacing:.2em;color:var(--accent)}
 .note{font-size:13px;color:var(--mute);padding:18px;background:#f0ede5;border:1px solid var(--line);margin-top:20px}
+.response-box{margin-top:26px;padding:24px;background:var(--card);border:1px solid var(--line)}
+.response-box label{display:block;font-size:14px;color:var(--ink);margin-bottom:10px}
+.response-box textarea{width:100%;min-height:190px;padding:14px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);font:15px/1.8 inherit;resize:vertical}
+.response-box button{margin-top:12px;padding:12px 18px;background:var(--accent);color:#fff;border:0;font-size:14px;cursor:pointer}
+.response-box button:hover{opacity:.88}
+.copy-status{font-size:12px;color:var(--mute);margin:10px 0 0}
 ul{padding-left:1.3em;color:var(--soft)}li{margin:8px 0}
 .cta{display:inline-block;padding:12px 20px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;margin:8px 8px 0 0;font-size:14px}
 footer{border-top:1px solid var(--line);padding-top:28px;color:var(--mute);font-size:12px;text-align:center;margin-top:80px}
@@ -43,7 +49,21 @@ footer{border-top:1px solid var(--line);padding-top:28px;color:var(--mute);font-
 </div>
 <p>参加するときは、次の3点を手がかりに考えてみてください。</p>
 <ul><li>AIに任せられることと、人間が担いたいことは何か。</li><li>自分の考えが変わった経験はあるか。</li><li>この問いを、仕事・学び・日常生活に置き換えると何が見えるか。</li></ul>
-<div class="note">参加方法について：現在、公開投稿・返信機能は準備中です。まずはLinkedInのSlow Thinking関連投稿へのコメント、またはAcademyの記事をきっかけにした対話から参加してください。投稿先の専用窓口は、利用しやすく安全な方法を確認したうえで順次整備します。</div>
+<div class="response-box">
+<label for="response-template">今週の問いへの考えを書いてみる</label>
+<textarea id="response-template">【今週の問い：AIが知識を持つ時代、人間の知性とは何か？】
+
+私が気になったこと・違和感：
+ 
+そう考えた理由や経験：
+ 
+別の見方をすると：
+ 
+まだ答えが出ていない問い：</textarea>
+<button type="button" id="copy-response">投稿文をコピーする</button>
+<p class="copy-status" id="copy-status" aria-live="polite">文章を編集してコピーし、LinkedInの関連投稿へのコメントなどに貼り付けてください。ここから直接投稿されることはありません。</p>
+</div>
+<div class="note">現在、このサイト内での公開投稿・返信機能はありません。まずは上のテンプレートで考えを言葉にし、LinkedInのSlow Thinking関連投稿へのコメントなどから参加できます。将来の投稿窓口は、個人情報・公開範囲・運営負荷を確認して整備します。</div>
 </section>
 
 <section>
@@ -69,5 +89,22 @@ footer{border-top:1px solid var(--line);padding-top:28px;color:var(--mute);font-
 <p class="note">このページは共同思考のための入口です。投稿フォームや参加者同士の返信機能は、個人情報・公開範囲・運営負荷を確認しながら次の段階で実装します。</p>
 </section>
 <footer>Slow Thinking Academy — Think Deeply. See the World Differently.</footer>
+<script>
+(function(){
+  const button=document.getElementById('copy-response');
+  const field=document.getElementById('response-template');
+  const status=document.getElementById('copy-status');
+  if(!button||!field||!status)return;
+  button.addEventListener('click',async function(){
+    try{
+      await navigator.clipboard.writeText(field.value);
+      status.textContent='コピーしました。LinkedInのコメント欄などに貼り付けてください。';
+    }catch(error){
+      field.focus();field.select();
+      status.textContent='自動コピーできませんでした。選択された文章を長押ししてコピーしてください。';
+    }
+  });
+})();
+</script>
 </main>
 </body></html>
