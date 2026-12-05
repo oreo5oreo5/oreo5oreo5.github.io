@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENTRY 047 — AI投資の「影の債務」は誰が負うのか──アップルとオラクル、データセンター戦略の分岐 — Slow Thinking Academy</title>
+<style>
+:root{--bg:#f7f5f0;--ink:#1f1d18;--ink-soft:#4a463d;--ink-mute:#8a8478;--line:#d9d3c4;--accent:#6b5d3f;--accent-soft:#a89473;--quote:#efe9dc;--card:#fbf9f3}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Songti SC",serif;line-height:2.05;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:80px 40px 160px}.site-header{display:flex;justify-content:space-between;align-items:baseline;padding:32px 40px;border-bottom:1px solid var(--line);background:rgba(247,245,240,.85)}
+.site-header .site-title{font-size:16px;letter-spacing:.06em;color:var(--ink);text-decoration:none}.site-header .site-nav{font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;letter-spacing:.2em;color:var(--accent);text-decoration:none}
+.crumbs{font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;letter-spacing:.15em;color:var(--ink-mute);margin-bottom:40px;padding-bottom:20px;border-bottom:1px solid var(--line);display:flex;align-items:center;flex-wrap:wrap;gap:8px;text-transform:uppercase}.crumbs a{color:var(--accent);text-decoration:none}.crumbs .sep{color:var(--line)}.crumbs .current{color:var(--ink)}
+.hero{padding-top:40px;padding-bottom:56px}.post-label{display:inline-block;font-family:"Helvetica Neue",sans-serif;font-size:11px;letter-spacing:.3em;color:var(--accent);margin-bottom:12px;text-transform:uppercase}
+.post-meta{display:flex;flex-wrap:wrap;gap:18px;align-items:baseline;margin-bottom:20px;font-size:12px;color:var(--ink-mute);font-family:"Helvetica Neue",sans-serif;letter-spacing:.05em;padding-top:14px;border-top:1px solid var(--line)}.post-meta>span{display:inline-flex;align-items:center}.post-meta>span::before{content:"─";margin-right:8px;color:var(--accent-soft);font-size:10px}.post-meta>span:first-child::before{display:none}
+h1.post-title{font-size:36px;font-weight:500;letter-spacing:.035em;line-height:1.5;margin:24px 0 28px;color:var(--ink)}.post-body p{margin-bottom:28px;color:var(--ink-soft);font-size:17px;line-height:2.05}.post-body h2{font-size:23px;font-weight:500;line-height:1.7;margin:56px 0 24px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:12px}
+.post-source-quote{margin:36px 0;padding:26px 30px;background:var(--quote);border-left:2px solid var(--accent);font-size:16px;line-height:2;color:var(--ink)}
+.post-tags{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:18px;align-items:center}.post-tags-label{font-family:"Helvetica Neue",sans-serif;font-size:11px;letter-spacing:.3em;color:var(--ink-mute);margin-right:8px}.post-tags span{font-size:13px;color:var(--accent)}.post-tags span::before{content:"#";color:var(--accent-soft);margin-right:1px}
+.post-group-note{margin-top:64px;padding:32px 36px;background:rgba(107,93,63,.04);border-left:2px solid var(--accent);font-size:14.5px;line-height:2;color:var(--ink-mute)}.post-group-note p{margin-bottom:14px;font-size:14.5px;color:var(--ink-mute)}.post-group-link{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--accent)}.post-group-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);word-break:break-all}
+.article-nav{margin-top:96px;padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}.article-nav a{font-family:"Helvetica Neue",sans-serif;font-size:12px;letter-spacing:.2em;color:var(--accent);text-decoration:none;padding:12px 20px;border:1px solid var(--line);background:#fff}.article-nav .center{margin:0 auto}
+@media(max-width:640px){body{font-size:16px}.wrap{padding:60px 24px 120px}.site-header{padding:24px;flex-direction:column;align-items:flex-start;gap:12px}h1.post-title{font-size:25px}.post-meta{flex-direction:column;gap:8px;align-items:flex-start}.post-source-quote{padding:22px 24px;font-size:15px}.article-nav{flex-direction:column;align-items:stretch}.article-nav .center{margin:0}.article-nav a{text-align:center}}
+:root{--thinking-red:#a33b32;--thinking-red-soft:#f4e7e3}strong,b,.key-point,.important-word{color:var(--thinking-red);font-weight:600}mark{background:linear-gradient(transparent 58%,rgba(163,59,50,.18) 58%);color:var(--thinking-red);padding:0 .12em}
+</style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M78Q2N8P');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M78Q2N8P" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="site-header"><a class="site-title" href="../index.html">Slow Thinking Academy</a><a class="site-nav" href="../groups/club.html">← GROUP ②</a></header>
+<div class="wrap">
+<section class="hero">
+<div class="crumbs"><a href="../index.html">Top</a><span class="sep">›</span><a href="../groups/club.html">GROUP ② club</a><span class="sep">›</span><span class="current">ENTRY 047</span></div>
+<span class="post-label">ENTRY — 047 / GROUP ②</span>
+<h1 class="post-title">AI投資の「影の債務」は誰が負うのか──アップルとオラクル、データセンター戦略の分岐</h1>
+<div class="post-meta"><span>2026.12.06</span><span>LinkedIn投稿「米テック『影の債務』268兆円」より</span></div>
+</section>
+<section><article class="post-body">
+<div class="post-source-quote">メタなど米ビッグテックで、バランスシート（貸借対照表）上では見えないAI関連投資の将来の債務が膨らんでいる。試算では主要5社合計で1兆6500億ドル（約268兆円）と約4年で8倍になり、実際の債務を上回った。リスク検証が一段と難しくなっている。</div>
+<p>この記事で気になったのは、米ビッグテック5社の顔ぶれです。メタ、アマゾン、グーグル、マイクロソフトに加えて、オラクルが含まれています。一方で、アップルは入っていません。</p>
+<p>なぜオラクルが入り、アップルが入っていないのでしょうか。私は、この違いにAI時代のデータセンター戦略を考えるヒントがあると思いました。</p>
+<h2>アップルがいないのは、投資の仕方が違うからか</h2>
+<p>まず、アップルについて考えます。アップルも自社のデータセンターやサーバー基盤を保有・運用していますが、AIの大規模計算基盤を自社だけで急拡大させるという点では、ハイパースケーラー各社とは戦略が異なります。外部のクラウドや計算資源を活用する領域もあります。</p>
+<p>つまり、アップルは今回の5社と比べて、AIインフラへの巨額投資や長期契約の負担が同じ形で表れにくい可能性があります。ただし、今回の記事の試算がどのような定義や対象範囲で企業を選んだのかを確認しなければ、アップルが対象外になった理由を一つに断定することはできません。</p>
+<p>それでも、<mark>自社でデータセンターを大規模に抱える企業と、外部の計算資源を組み合わせる企業のどちらが、AI時代に有利なのか</mark>という比較はできます。</p>
+<p>自社でインフラを持てば、計算能力や供給を自らコントロールしやすくなります。一方で、設備投資、電力、土地、建設費、減価償却、資金調達などの負担も引き受けます。外部に依存すれば初期投資を抑えられる反面、供給制約や価格交渉、他社への依存という別のリスクが生まれます。</p>
+<p>アップルがこの選択によって一人勝ちするかどうかは、まだ分かりません。重要なのは、AIの競争力を「どれだけ設備を持つか」だけでなく、「どのように計算資源を確保するか」という視点から見ることだと思います。</p>
+<h2>オラクルはなぜ「影の債務」が大きいのか</h2>
+<p>一方、オラクルが今回の5社に含まれていることは、非常に象徴的です。記事によると、オラクルは米オープンAIと大規模データセンター構想「スターゲート」を進め、外部の運営会社とのリース契約などを活用しています。同社の見えない債務は2026年5月末時点で2733億ドルとされ、4年間で30倍以上に増えたと報じられています。</p>
+<p>ここでいう「影の債務」は、必ずしも違法な簿外処理や隠された借金を意味するものではありません。リース契約、長期の設備利用契約、関連会社や特別目的会社を介した資金調達など、通常の借入金とは異なる形で将来の支払い義務や投資負担が生じることを指しています。会計上の表示方法によって、貸借対照表だけを見ても負担の全体像がつかみにくい場合があります。</p>
+<p>AIデータセンターは、土地や建物だけでなく、サーバー、GPU、電力設備、冷却設備、通信網などに巨額の資金が必要です。しかも、建設したからといってすぐに投資を回収できるとは限りません。顧客との契約が長期にわたる一方で、技術革新によって設備の陳腐化が早まる可能性もあります。</p>
+<p><mark>AI投資のリスクは、借入金の額だけでは測れない。</mark>将来どれだけの支払いを約束し、どれだけの需要を前提に設備を建設しているのかまで見なければ、企業の財務体質は分かりません。</p>
+<h2>日本のソフトバンクにも同じ問題は起きるのか</h2>
+<p>スターゲート計画には、ソフトバンクグループの孫正義氏も深く関わっています。そこで気になるのが、日本企業にも同じような「影の債務」が生じるのかという点です。</p>
+<p>ただし、オラクルのリース契約と、ソフトバンクが計画に関与することは、会計上同じ意味ではありません。ソフトバンク側にどのような負担が生じるかは、出資なのか、融資なのか、保証なのか、長期の利用契約なのか、あるいは共同事業なのかによって変わります。プロジェクトへの参加だけで、オラクルと同じ規模・性質の簿外債務を負うと決まるわけではありません。</p>
+<p>だからこそ、今後はソフトバンクの決算を見る際にも、表面上の借入金だけでなく、保証債務、リース、出資先への追加支援義務、長期契約、プロジェクトファイナンスなどを確認する必要があると思います。</p>
+<h2>日本はデータセンターを自前で持つべきか</h2>
+<p>もう一つ、日本にとって重要な論点があります。それは、AIの基盤となるデータセンターを国内でどこまで自前で確保するのか、それとも海外の事業者やクラウドに依存するのかという問題です。</p>
+<p>国内に大規模なデータセンターを整備すれば、データの管理や経済安全保障、国内産業の育成という面で利点があります。しかし、建設費だけでなく、電力や水、土地、人材の確保も必要です。地域社会との共存や、電力網への負荷も考えなければなりません。</p>
+<p>反対に、海外のクラウドや計算資源を活用すれば、投資負担を抑えながら先端技術を利用できる可能性があります。ただし、供給が止まった場合や国際関係が変化した場合に、重要なサービスを維持できるのかという課題が残ります。</p>
+<p><mark>自前で持つことが自立なのか、外部を賢く使うことが合理性なのか。</mark>この問いは、企業の経営戦略だけでなく、日本の産業政策や経済安全保障にもつながっています。</p>
+<h2>AIバブルを測るのは、期待値だけではない</h2>
+<p>最後に気になるのは株価です。AIへの期待が大きいほど、企業は先行して設備投資を進めます。しかし、投資額が増えれば、将来の売上や利益がそれに見合うかどうかが問われます。</p>
+<p>市場が注目するのは、AI関連売上の伸びだけではありません。データセンターへの設備投資額、リースや長期契約による将来の支払い、資金調達コスト、稼働率、投資回収期間、そしてキャッシュフローです。これらの数字が決算でどのように示されるかによって、投資家の評価が変わる可能性があります。</p>
+<p>今回の「影の債務」が株価にどこまで織り込まれているのか。決算をきっかけに一時的な調整が起こるのか、それともAI投資全体への見方が変わるのか。現時点で結論を出すことはできませんが、私は今後の決算で、この点を注意深く見ていきたいと思います。</p>
+<p>AIバブルかどうかを判断するには、技術への期待だけでなく、<mark>その成長を支える資金と将来の支払い義務が、どこに、どのような形で積み上がっているのか</mark>を見る必要があるのではないでしょうか。</p>
+<p>皆さまは、このビッグテックの「影の債務」と、アップル・オラクルの戦略の違いをどのように考えますか？</p>
+</article>
+<div class="post-tags"><span class="post-tags-label">Tags</span><span>AI投資</span><span>影の債務</span><span>簿外債務</span><span>ビッグテック</span><span>データセンター</span><span>オラクル</span><span>アップル</span><span>ソフトバンク</span><span>AIバブル</span></div>
+<div class="post-group-note">
+<p><strong>このグループでは、</strong></p>
+<p>経済・金融・国際情勢を「急がず、深く」読み解くことを大切にしています。</p>
+<p>ニュースを単なる出来事として消費するのではなく、その背景にある構造や、これから起こり得る変化を考える。</p>
+<p>一つのニュースから問いを育て、異なる視点を持ち寄りながら、世界をゆっくり読んでいきます。</p>
+<p><strong>Slow thinking club ─ 世界をゆっくり読む会。</strong></p>
+<p>答えを急がず、問いを持ったまま考えてみたい方。ぜひ、この対話に加わってください。</p>
+<p class="post-group-link">@WB登記測量事務所<br><a href="https://lnkd.in/g8nGQUT6" target="_blank" rel="noopener">https://lnkd.in/g8nGQUT6</a></p>
+</div>
+<nav class="article-nav"><a class="center" href="../groups/club.html">GROUP ② に戻る</a><a href="../index.html">↑ 目次に戻る</a></nav>
+</section></div></body></html>
