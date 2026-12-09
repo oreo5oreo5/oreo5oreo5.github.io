@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oreo5oreo5.github.io/slow-thinking-academy/sitemap.xml
